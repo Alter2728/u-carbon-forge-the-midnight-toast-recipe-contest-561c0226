@@ -1,0 +1,7 @@
+candidate 0: Ollama failed (<urlopen error [Errno 111] Connection refused>); heuristic used
+candidate 1: Ollama failed (<urlopen error [Errno 111] Connection refused>); heuristic used
+candidate 2: Ollama failed (<urlopen error [Errno 111] Connection refused>); heuristic used
+candidate 3: Ollama failed (<urlopen error [Errno 111] Connection refused>); heuristic used
+candidate 4: Ollama failed (<urlopen error [Errno 111] Connection refused>); heuristic used
+
+Recommended winner (score 76/100): Hot Honey Cheese Toast. Bread: 1 thick slice of sourdough. Ingredients: 1 tbsp butter, 1/3 cup shredded mozzarella, 1 tsp honey, a pinch of chili flakes. Toast the bread until golden. Butter it edge to edge, pile on the mozzarella, and return it to a toaster oven or lidded pan for 1-2 minutes, until the cheese slumps and bubbles. Drizzle with honey, scatter the chili flakes, and eat while the cheese still pulls. Salty, sweet, and warm with heat on a shattering crust.
