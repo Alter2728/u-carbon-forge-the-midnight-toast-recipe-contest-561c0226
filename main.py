@@ -32,6 +32,8 @@ def validate_recipe(text: str) -> None:
     ingredients = [item.strip() for item in ingredient_text.split(",") if item.strip()]
     if len(ingredients) != 4:
         raise ValueError(f"recipe lists {len(ingredients)} ingredients; expected 4")
+    if len(text.splitlines()) != 1:
+        raise ValueError("recipe must stay on one line")
 
 
 def main() -> None:
